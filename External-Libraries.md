@@ -18,7 +18,7 @@ http://www.eyecon.ro/bootstrap-datepicker
 **jQuery**
 
 https://jquery.com/
-* 2.2.0 (1.11.1)
+* 2.2.2 (1.11.1)
 
 **Photoset-Grid** 
 
