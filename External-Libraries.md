@@ -28,7 +28,7 @@ http://www.eyecon.ro/bootstrap-datepicker
 
 https://jquery.com/
 * Official Release: 2.2.3
-* We are using: 2.2.2
+* We are using: 2.2.3
 
 **Photoset-Grid** 
 
