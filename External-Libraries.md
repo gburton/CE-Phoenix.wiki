@@ -1,5 +1,5 @@
 # External Libraries 
-### as of 2019-04-10
+### as of 2019-04-25
 
 | **Library** | **URL** | **Latest** | **Frozen** | **Edge** |
 | :--- | :--- | :--- | :--- | :--- |
