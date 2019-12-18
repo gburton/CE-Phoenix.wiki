@@ -1,5 +1,5 @@
 # External Libraries 
-### as of 20191027T10:16:00
+### as of 20191218T15:29:00
 
 | **Library** | **URL** | **Latest** | **Frozen** | **Phoenix** |
 | :--- | :--- | :--- | :--- | :--- |
