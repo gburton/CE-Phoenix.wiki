@@ -1,6 +1,6 @@
 # External Libraries 
 
-| **Library** | **Latest Library** | **Frozen** | **Phoenix v1.0.5.0** | **Phoenix v1.0.5.3** |
+| **Library** | **Latest Library** | **Frozen** | **Phoenix v1.0.5.0** | **Phoenix v1.0.5.4** |
 | :--- | :--- | :--- | :--- | :--- |
 | **Bootstrap**<br>http://getbootstrap.com/ | `4.4.1` | 3.3.7 | `4.4.1` | `4.4.1` |
 | **jQuery**<br>https://jquery.com/ | `3.4.1` | 3.1.1 | `3.4.1` | `3.4.1` |
