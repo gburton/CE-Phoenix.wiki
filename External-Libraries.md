@@ -1,10 +1,10 @@
 # External Libraries 
 
-| **Library** | **Latest Library** | **Frozen** | **Phoenix v1.0.5.0** | **Phoenix v1.0.5.4** |
+| **Library** | **Latest Library** | **Frozen** | **Phoenix v1.0.5.0** | **Phoenix v1.0.5.5** |
 | :--- | :--- | :--- | :--- | :--- |
 | **Bootstrap**<br>http://getbootstrap.com/ | `4.4.1` | 3.3.7 | `4.4.1` | `4.4.1` |
 | **jQuery**<br>https://jquery.com/ | `3.4.1` | 3.1.1 | `3.4.1` | `3.4.1` |
-| **FontAwesome**<br>http://fontawesome.io/ | `5.12.1` | 5.0.6 | `5.12.1` | `5.12.1` |
+| **FontAwesome**<br>http://fontawesome.io/ | `5.13.0` | 5.0.6 | 5.12.1 | 5.12.1 |
 | **Colorbox**<br>http://www.jacklmoore.com/colorbox | `1.6.4` | 1.6.3 | `1.6.4` | N/A |
 | **Photoset-Grid**<br>http://stylehatch.github.com/photoset-grid/ | `1.0.1` | `1.0.1` | `1.0.1` | N/A |
 
